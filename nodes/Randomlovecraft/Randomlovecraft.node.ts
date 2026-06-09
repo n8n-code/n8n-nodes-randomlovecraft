@@ -4,14 +4,14 @@ import { booksDescription } from './resources/books';
 
 export class Randomlovecraft implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'randomlovecraft',
+		displayName: 'Randomlovecraft',
 		name: 'N8nDevRandomlovecraft',
 		icon: { light: 'file:./randomlovecraft.svg', dark: 'file:./randomlovecraft.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Random sentences from the complete works of H.P. Lovecraft. CORS-enabled',
-		defaults: { name: 'randomlovecraft' },
+		defaults: { name: 'Randomlovecraft' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

@@ -8,7 +8,7 @@ import type {
 export class RandomlovecraftApi implements ICredentialType {
 	name = 'N8nDevRandomlovecraftApi';
 
-	displayName = 'randomlovecraft API';
+	displayName = 'Randomlovecraft API';
 
 	icon: Icon = { light: 'file:../nodes/Randomlovecraft/randomlovecraft.svg', dark: 'file:../nodes/Randomlovecraft/randomlovecraft.dark.svg' };
 
@@ -22,7 +22,7 @@ export class RandomlovecraftApi implements ICredentialType {
 			default: 'https://randomlovecraft.com/api',
 			required: true,
 			placeholder: 'https://randomlovecraft.com/api',
-			description: 'The base URL of your randomlovecraft API server',
+			description: 'The base URL of your Randomlovecraft API server',
 		},
 		{
 			displayName: 'API Key',

@@ -53,10 +53,21 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Sentences | Get random sentences from a specific book, Get a random sentence, Get a specific sentence |
-| Books | Get list all books |
+<details>
+<summary><b>Sentences</b> (3 operations)</summary>
+
+- Get Random sentences from a specific book
+- Get A random sentence
+- Get A specific sentence
+
+</details>
+
+<details>
+<summary><b>Books</b> (1 operations)</summary>
+
+- Get List all books
+
+</details>
 
 ---
 
